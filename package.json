@@ -1,0 +1,9 @@
+{
+  "name": "bun-hello-world",
+  "version": "1.0.0",
+  "module": "main.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
